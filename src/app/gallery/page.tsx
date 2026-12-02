@@ -194,7 +194,22 @@ export default function GalleryPage() {
         title="Wedding Photos"
         subtitle="Julian & Shelby"
         variant="rose"
-      />
+      >
+        <p
+          className="font-body text-xs tracking-widest uppercase text-cream opacity-70"
+          style={{ letterSpacing: "0.2em" }}
+        >
+          Photos by{" "}
+          <a
+            href="https://www.devstroudphoto.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-4 hover:opacity-80 transition-opacity"
+          >
+            Dev Stroud Photo
+          </a>
+        </p>
+      </PageHeader>
 
       <div className="max-w-5xl mx-auto px-6 pt-10">
         <Divider className="mb-6" />

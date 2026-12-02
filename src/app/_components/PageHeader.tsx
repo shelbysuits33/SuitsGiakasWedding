@@ -1,3 +1,5 @@
+import type { ReactNode } from "react";
+
 type Variant =
   "default" | "sage" | "olive" | "muted" | "mist" | "rose" | "espresso";
 
@@ -5,6 +7,7 @@ interface PageHeaderProps {
   title: string;
   subtitle?: string;
   variant?: Variant;
+  children?: ReactNode;
 }
 
 const variantClasses: Record<
@@ -72,6 +75,7 @@ export default function PageHeader({
   title,
   subtitle,
   variant = "default",
+  children,
 }: PageHeaderProps) {
   const v = variantClasses[variant];
   return (
@@ -90,6 +94,9 @@ export default function PageHeader({
         >
           {subtitle}
         </p>
+      )}
+      {children && (
+        <div className="absolute inset-x-0 bottom-4 px-6">{children}</div>
       )}
     </div>
   );
